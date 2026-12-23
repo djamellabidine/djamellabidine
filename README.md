@@ -15,6 +15,15 @@
 
 ---
 
+## Certifications
+
+| Certificate | Issuer | Date | Credential / Link |
+| --- | --- | --- | --- |
+| **What We Stand For: Essentials of Children's Rights** | UNICEF (Agora) | 09/08/26 | [`1353744981DL`](certificates/UNICEF_Essentials_of_Childrens_Rights.pdf) |
+| **Business Email** | HP LIFE / HP Foundation | 7/1/2025 | [Verify Credential](https://www.life-global.org/certificate/01fab9a9-a729-48b6-be34-960db565fb4f) |
+
+---
+
 ## Tech Stack
 
 - **Mobile:** Kotlin, Jetpack Compose, Material 3, Swift, SwiftUI, Core Image, CameraX, ML Kit, AVFoundation, Vision
