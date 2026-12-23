@@ -1,6 +1,6 @@
 # Hi, I'm Djamel Labidine 👋
 
-**Automation Engineer** building cross-platform mobile apps, web tools, and QR-powered live event platforms.
+**Automation Engineer** & **Head of IT Department at EcoGeeks Scientific Club (ESSA Tlemcen)** — building cross-platform mobile apps, web tools, and QR-powered live event platforms.
 
 ---
 
