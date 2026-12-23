@@ -19,8 +19,14 @@
 
 | Certificate | Issuer | Date | Credential / Link |
 | --- | --- | --- | --- |
+| **Simulink Onramp** | MathWorks (MATLAB Academy) | Sep 2026 | [Certificate](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=a5c218cf-947f-466f-9bbe-9647c395d7cc&) · [Report](https://matlabacademy.mathworks.com/progress/share/report.html?id=a5c218cf-947f-466f-9bbe-9647c395d7cc&) |
+| **MATLAB Onramp** | MathWorks (MATLAB Academy) | Aug 2026 | [Certificate](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=6e4b8036-eabc-4c6f-9c7e-fd7585462db6&) · [Report](https://matlabacademy.mathworks.com/progress/share/report.html?id=6e4b8036-eabc-4c6f-9c7e-fd7585462db6&) |
 | **What We Stand For: Essentials of Children's Rights** | UNICEF (Agora) | 09/08/26 | [`1353744981DL`](certificates/UNICEF_Essentials_of_Childrens_Rights.pdf) |
-| **Business Email** | HP LIFE / HP Foundation | 7/1/2025 | [Verify Credential](https://www.life-global.org/certificate/01fab9a9-a729-48b6-be34-960db565fb4f) |
+| **Success Mindset** | HP LIFE / HP Foundation | Aug 2026 | [Verify Credential](https://www.life-global.org/certificate/cee176d9-d96d-4de4-85ca-5027dd14b0a6) |
+| **Effective Presentations** | HP LIFE / HP Foundation | Sep 2025 | [Verify Credential](https://www.life-global.org/certificate/cd32ff23-8621-43ab-91fb-1e01bdb602b5) |
+| **Data Science & Analytics** | HP LIFE / HP Foundation | Jul 2025 | [Verify Credential](https://www.life-global.org/certificate/6e2802af-5e8d-4cb6-9646-ac17d058e9bb) |
+| **AI for Beginners** | HP LIFE / HP Foundation | Jul 2025 | [Verify Credential](https://www.life-global.org/certificate/28f6e89c-45b3-4182-9c08-af628c7a9b35) |
+| **Business Email** | HP LIFE / HP Foundation | Jul 2025 | [Verify Credential](https://www.life-global.org/certificate/01fab9a9-a729-48b6-be34-960db565fb4f) |
 
 ---
 
