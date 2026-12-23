@@ -15,20 +15,48 @@
 
 ---
 
-## Certifications
+## Certificates & Credentials
+
+### Engineering, Automation & AI
 
 | Certificate | Issuer | Date | Credential / Link |
 | --- | --- | --- | --- |
 | **Simulink Onramp** | MathWorks (MATLAB Academy) | Sep 2026 | [Certificate](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=a5c218cf-947f-466f-9bbe-9647c395d7cc&) · [Report](https://matlabacademy.mathworks.com/progress/share/report.html?id=a5c218cf-947f-466f-9bbe-9647c395d7cc&) |
 | **MATLAB Onramp** | MathWorks (MATLAB Academy) | Aug 2026 | [Certificate](https://matlabacademy.mathworks.com/progress/share/certificate.html?id=6e4b8036-eabc-4c6f-9c7e-fd7585462db6&) · [Report](https://matlabacademy.mathworks.com/progress/share/report.html?id=6e4b8036-eabc-4c6f-9c7e-fd7585462db6&) |
+| **1 Million Prompters** | Dubai Future Foundation (`dub.ai`) | — | [`eAvepxIRUzGh`](https://omp.dub.ai/certificate/eAvepxIRUzGh) |
+| **Data Science & Analytics** | HP LIFE / HP Foundation | Jul 2025 | [Verify Credential](https://www.life-global.org/certificate/6e2802af-5e8d-4cb6-9646-ac17d058e9bb) |
+| **AI for Beginners** | HP LIFE / HP Foundation | Jul 2025 | [Verify Credential](https://www.life-global.org/certificate/28f6e89c-45b3-4182-9c08-af628c7a9b35) |
+| **Open Source Workshop** (DOMINOX Event) | TechSquad Club (ESSA Tlemcen) | Nov 2026 | [View Certificate](certificates/DOMINOX_Open_Source_Workshop_2026.jpg) |
+
+### Industrial Internships (Automation)
+
+| Organization | Field | Period | Attestation |
+| --- | --- | --- | --- |
+| **Top Gloves Latex Industries** (Ain Temouchent) | Automatique | 15–29 Nov 2026 | [View Attestation](certificates/Internship_Top_Gloves_Nov_2026.jpg) |
+| **Société Ciment de Béni-Saf (S.C.I.B.S)** | Automatique | 15 Mar – 2 Apr 2026 | [View Attestation](certificates/Internship_SCIBS_Mar_2026.jpg) |
+
+### Competitions, Leadership & Volunteering
+
+| Achievement / Training | Organizer | Date | Certificate |
+| --- | --- | --- | --- |
+| **1st Place — DOMINOX Event** (with EcoGeeks Club) | TechSquad Club (ESSA Tlemcen) | Nov 2026 | [View Certificate](certificates/DOMINOX_1st_Place_2026.jpg) |
+| **Head of IT Department — ECO-AWARE Competition** | EcoGeeks Club (ESSA Tlemcen) | Oct 2026 | [View Certificate](certificates/ECO_AWARE_Head_of_IT_2026.jpg) |
+| **DOMINOX Event — Organization** (TechSquad Member) | TechSquad Club (ESSA Tlemcen) | Nov 2026 | [View Certificate](certificates/DOMINOX_Organizer_TechSquad_2026.jpg) |
+| **DOMINOX Event — Participation** (EcoGeeks Member) | TechSquad Club (ESSA Tlemcen) | Nov 2026 | [View Certificate](certificates/DOMINOX_Participant_EcoGeeks_2026.jpg) |
+| **Engineers Week — Organization** (TechSquad Member) | TechSquad Club (ESSA Tlemcen) | Nov 2025 | [View Certificate](certificates/TechSquad_Engineers_Week_2025.jpg) |
+| **First Aid Training Session** | Algerian Red Crescent & EcoGeeks Club | Dec 2026 | [View Certificate](certificates/Red_Crescent_First_Aid_2026.jpg) |
+| **Pink October — Breast Cancer Awareness** | EcoGeeks Club (ESSA Tlemcen) | Oct 2026 | [View Certificate](certificates/Pink_October_Participation.jpg) |
 | **What We Stand For: Essentials of Children's Rights** | UNICEF (Agora) | 09/08/26 | [`1353744981DL`](certificates/UNICEF_Essentials_of_Childrens_Rights.pdf) |
+
+### Business, Communication & Languages
+
+| Certificate | Issuer | Date | Credential / Link |
+| --- | --- | --- | --- |
+| **General English Language Consolidation** (`#25/m/04`) | Higher School in Applied Sciences (ESSA Tlemcen) | Nov 2025 – Apr 2026 | [View Certificate](certificates/ESSA_General_English_2026.jpg) |
 | **Success Mindset** | HP LIFE / HP Foundation | Aug 2026 | [Verify Credential](https://www.life-global.org/certificate/cee176d9-d96d-4de4-85ca-5027dd14b0a6) |
 | **Communication Skills** | M3aarf Platform | Sep 2025 | [`c30dfa59`](https://www.m3aarf.com/student/certificate/c30dfa59) |
 | **Effective Presentations** | HP LIFE / HP Foundation | Sep 2025 | [Verify Credential](https://www.life-global.org/certificate/cd32ff23-8621-43ab-91fb-1e01bdb602b5) |
-| **Data Science & Analytics** | HP LIFE / HP Foundation | Jul 2025 | [Verify Credential](https://www.life-global.org/certificate/6e2802af-5e8d-4cb6-9646-ac17d058e9bb) |
-| **AI for Beginners** | HP LIFE / HP Foundation | Jul 2025 | [Verify Credential](https://www.life-global.org/certificate/28f6e89c-45b3-4182-9c08-af628c7a9b35) |
 | **Business Email** | HP LIFE / HP Foundation | Jul 2025 | [Verify Credential](https://www.life-global.org/certificate/01fab9a9-a729-48b6-be34-960db565fb4f) |
-| **1 Million Prompters** | Dubai Future Foundation (dub.ai) | — | [`eAvepxIRUzGh`](https://omp.dub.ai/certificate/eAvepxIRUzGh) |
 
 ---
 
